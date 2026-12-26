@@ -2,6 +2,8 @@
 
 **Turn a PDF, slides, a textbook chapter or a photo of your notes into revision notes, key terms, flashcards and practice questions.**
 
+**[Open the converter](https://study-material-converter.vercel.app)**. No account needed. Your files stay in your browser.
+
 It runs entirely in your browser. No account, no server, no API key needed. Your files are never uploaded.
 
 ![Home](docs/home.png)
