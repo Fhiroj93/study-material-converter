@@ -10,18 +10,18 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@fontsource-variable/hanken-grotesk": "^5.3.1",
-    "@fontsource-variable/literata": "^5.3.1",
+    "@fontsource-variable/hanken-grotesk": "^6.0.1",
+    "@fontsource-variable/literata": "^6.0.2",
     "idb": "^8.0.4",
     "jszip": "^3.10.2",
-    "katex": "^0.19.1",
+    "katex": "^0.19.4",
     "mammoth": "^1.13.1",
     "pdfjs-dist": "^6.5.438",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sql.js": "^1.17.0",
     "tesseract.js": "^7.0.0",
-    "ts-fsrs": "^5.4.2"
+    "ts-fsrs": "^6.0.1"
   },
   "devDependencies": {
     "@types/katex": "^0.16.8",
@@ -32,7 +32,7 @@
     "@vitejs/plugin-react": "^6.4.0",
     "fake-indexeddb": "^6.2.9",
     "typescript": "^7.1.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "private": true,
